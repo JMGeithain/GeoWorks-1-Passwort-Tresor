@@ -1,0 +1,46 @@
+# Help for Password Vault, format see help_de.txt
+S To browse this help…
+B Use the scroll bar on the right or the buttons Page up and Page down at the bottom of the window. Close or Esc leaves the help.
+
+H SETTING UP THE VAULT
+B Click the door and type the same master password twice.
+B Move the mouse around over the door until all lamps are lit. This is where the randomness for the encryption comes from. Without a mouse, press many different keys.
+B The master password needs at least 10 characters. Five or more random words in a row are best.
+S The master password is not stored anywhere. If you forget it, your entries are lost.
+
+H OPENING AND LOCKING
+B Open: click the door or press Ctrl+O and type the master password. The lock works for about two seconds, on very old computers for up to a few minutes.
+B Lock: Ctrl+L or the button at the bottom left. Leaving the program locks the vault, too.
+B It locks by itself after three minutes without use. The Options menu also offers 1 and 10 minutes and never. Unsaved input on an open panel is lost then.
+
+H ENTRIES
+B New (Ctrl+N), Edit (Ctrl+E, Enter or double click), Delete (Ctrl+D).
+B Tab or the up and down arrows change the field, Enter means OK, Esc cancels.
+B Generate password makes one of 8 to 40 characters. Characters that are easily confused, such as I, l, 1, O and 0, are left out.
+B Every change is encrypted and saved at once. The vault holds 200 entries.
+
+H SHOWING AND COPYING
+B Ctrl+P copies the password, Ctrl+B the user name. The clipboard is overwritten after 30 seconds.
+B Ctrl+Z shows or hides the password, and so does a click on the field. Digits are blue, special characters red.
+B Hidden passwords always show ten dots, so nobody can tell the length.
+
+H SEARCHING
+T Just start typing: the list shows only entries that contain the text, except in the password itself. Esc clears the search. Below it you can choose a type, such as Bank.
+
+H CHANGING THE MASTER PASSWORD
+T Menu Vault, Change master password. Older backups keep the previous master password.
+
+H BACKUPS
+B Create backup puts a file such as 270101A.TRS into GEOWORKS\DOCUMENT. Keep a copy on another disk as well.
+B Restore backup lists all *.TRS files in that folder. The master password from the time of the backup applies.
+B The FreeGEOS version (Passwort-Tresor) uses the same format: its backups can be restored here and vice versa.
+
+H FILES IN GEOWORKS\DOCUMENT
+B TRESOR.DAT is the vault.
+B TRESOR.BAK is the state before it was last saved.
+
+H HOW SAFE IS IT?
+B Encryption is ChaCha20, sealed with HMAC-SHA-256. The key is derived from the master password (PBKDF2).
+B A long master password is what matters. A fast computer tries short words very quickly.
+B GeoWorks writes the clipboard to disk. The program cannot fully rule out that traces remain.
+B The vault does not help against programs that record keys or the screen. Nobody has reviewed it independently.

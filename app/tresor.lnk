@@ -1,0 +1,5 @@
+format dos com
+option quiet, nodefaultlibs, map=out/tresor.map
+name out/tresor.com
+file out/geruest.obj
+file out/tresor.obj

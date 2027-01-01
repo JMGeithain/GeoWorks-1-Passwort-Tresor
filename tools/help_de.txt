@@ -1,0 +1,48 @@
+# Hilfe zum Passwort-Tresor -> echtes Hilfefenster (tools/gen_helptext.py).
+# "H " Ueberschrift, "T " Text, "B " Aufzaehlung, "S " hervorgehobene Zeile,
+# leere Zeile = Absatzende.
+S Zum Blättern in dieser Hilfe…
+B Die Bildlaufleiste rechts benutzen oder die Knöpfe Seite hoch und Seite runter unten im Fenster. Schließen oder Esc beendet die Hilfe.
+
+H DEN TRESOR EINRICHTEN
+B Klick auf die Tür und gib zweimal dasselbe Hauptpasswort ein.
+B Beweg die Maus über der Tür hin und her, bis alle Lampen leuchten. Daraus entsteht der Zufall für die Verschlüsselung. Ohne Maus: viele verschiedene Tasten drücken.
+B Das Hauptpasswort braucht mindestens 10 Zeichen. Am besten sind fünf oder mehr zufällige Wörter hintereinander.
+S Das Hauptpasswort steht nirgends. Wer es vergisst, kommt nicht mehr an seine Einträge.
+
+H ÖFFNEN UND VERSCHLIESSEN
+B Öffnen: Klick auf die Tür oder Strg+O, dann das Hauptpasswort eingeben. Das Schloss rechnet rund zwei Sekunden, auf sehr alten Rechnern bis zu einigen Minuten.
+B Verschließen: Strg+L oder der Knopf unten links. Auch beim Verlassen wird der Tresor verschlossen.
+B Von selbst verschließt er sich nach drei Minuten Pause. Im Menü Optionen gibt es auch 1 und 10 Minuten und nie. Ungespeicherte Eingaben auf einer offenen Tafel gehen dabei verloren.
+
+H EINTRÄGE
+B Neu (Strg+N), Ändern (Strg+E, Eingabe oder Doppelklick), Löschen (Strg+D).
+B Tabulatortaste oder Pfeil auf und ab wechselt das Feld, Eingabe bedeutet OK, Esc bricht ab.
+B Passwort erzeugen würfelt ein Passwort mit 8 bis 40 Zeichen. Leicht verwechselbare Zeichen wie I, l, 1, O und 0 kommen nicht vor.
+B Jede Änderung wird gleich verschlüsselt gespeichert. Der Tresor fasst 200 Einträge.
+
+H ZEIGEN UND KOPIEREN
+B Strg+P kopiert das Passwort, Strg+B den Benutzer. Nach 30 Sekunden wird die Zwischenablage überschrieben.
+B Strg+Z zeigt oder verdeckt das Passwort, auch ein Klick auf das Feld. Ziffern sind blau, Sonderzeichen rot.
+B Verdeckt sind immer zehn Punkte zu sehen, damit niemand die Länge ablesen kann.
+
+H SUCHEN
+T Einfach lostippen: Die Liste zeigt nur noch Einträge, in denen der Text vorkommt, außer im Passwort selbst. Esc hebt die Suche auf. Darunter lässt sich eine Art wählen, zum Beispiel Bank.
+
+H HAUPTPASSWORT ÄNDERN
+T Menü Tresor, Hauptpasswort ändern. Ältere Sicherungen behalten das bisherige Hauptpasswort.
+
+H SICHERUNGSKOPIEN
+B Sicherungskopie anlegen legt eine Datei wie 270101A.TRS in GEOWORKS\DOCUMENT. Heb sie auch auf einem anderen Datenträger auf.
+B Sicherung zurückholen zeigt alle *.TRS in diesem Ordner. Es gilt das Hauptpasswort, das beim Anlegen galt.
+B Der Passwort-Tresor für FreeGEOS benutzt dasselbe Format: Seine Sicherungen lassen sich hier zurückholen und umgekehrt.
+
+H DATEIEN IN GEOWORKS\DOCUMENT
+B TRESOR.DAT ist der Tresor.
+B TRESOR.BAK ist der Stand vor dem letzten Speichern.
+
+H WIE SICHER IST DAS?
+B Verschlüsselt wird mit ChaCha20, versiegelt mit HMAC-SHA-256. Der Schlüssel entsteht aus dem Hauptpasswort (PBKDF2).
+B Entscheidend ist ein langes Hauptpasswort. Ein schneller Rechner probiert kurze Wörter schnell durch.
+B GeoWorks schreibt die Zwischenablage auf die Platte. Reste davon kann das Programm nicht ganz ausschließen.
+B Gegen Programme, die Tasten oder Bildschirm mitlesen, hilft der Tresor nicht. Niemand hat ihn unabhängig geprüft.

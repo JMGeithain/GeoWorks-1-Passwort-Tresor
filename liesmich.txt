@@ -1,0 +1,32 @@
+Passwort-Tresor fuer GeoWorks 1 - Version 1.0
+=============================================
+
+Verwahrt Zugangsdaten verschluesselt hinter einem Hauptpasswort.
+
+Installation
+  GeoWorks beenden, TRESOR.GEO nach GEOWORKS\WORLD kopieren, GeoWorks
+  starten und im GeoManager "Passwort-Tresor" doppelklicken.
+
+Wichtig
+  Das Hauptpasswort steht nirgends. Wer es vergisst, kommt nicht mehr an
+  seine Eintraege. Am besten fuenf oder mehr zufaellige Woerter nehmen.
+
+Erster Start
+  Auf die Tuer klicken, Hauptpasswort zweimal eingeben, dann die Maus ueber
+  der Tuer bewegen, bis alle Lampen leuchten.
+
+Tasten
+  Strg+O  Tresor oeffnen         Strg+L  verschliessen
+  Strg+N  neuer Eintrag          Strg+E, Eingabe  aendern
+  Strg+D  loeschen               Strg+Z  Passwort zeigen
+  Strg+B  Benutzer kopieren      Strg+P  Passwort kopieren
+  Tippen  suchen                 Esc     Suche aufheben
+  F3      Verlassen
+
+Dateien in GEOWORKS\DOCUMENT
+  TRESOR.DAT   der Tresor, verschluesselt
+  TRESOR.BAK   Stand vor dem letzten Speichern
+  *.TRS        Sicherungskopien, auch die vom Passwort-Tresor fuer FreeGEOS
+
+2027 (c) Johannes Moeller, Syhra - Apache-Lizenz 2.0
+Programmiert mit Hilfe von KI (Muse, ChatGPT und Claude)
